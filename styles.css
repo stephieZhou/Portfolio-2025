@@ -1,0 +1,263 @@
+body, html {
+    margin: 0;
+    padding:0;
+    background-color:#DFA312;
+    scrollbar-width: none;
+}
+
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+
+.container1 {
+    margin:auto;
+    padding: 12em 0 12em 0;
+    background-image: url("IMG_7196.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width:100%;
+    max-width: 100%;
+    position: relative;
+}
+
+.container1 h1 {
+    position:absolute;
+    left:0;
+    bottom:0;
+    padding-bottom: 5%;
+    width:30%;
+    margin-left:1em;
+    font-size: 50px;
+    color: #e7f5d9;
+    text-shadow: 5px 5px 2px #04201c;
+    font-family: "Cookie", cursive;
+}
+
+.custom-shape-divider-bottom-1764652868 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.about_me {
+    background-color:#B4CA9D;
+    padding: 4em 0 8em 0;
+    position: relative;
+    justify-content: center;
+    margin:auto;
+    display: flex;
+}
+
+.desc {
+    display:flex;
+    align-items: center;
+    border: 5px dotted #477911;
+        padding: 2em;
+        border-radius: 1em;
+}
+
+.desc h2 {
+    width:12em;
+
+}
+
+.desc img {
+    border-radius: 20%;
+    height:15em;
+    margin-right: 3em;
+}
+
+.desc img:hover {
+    box-shadow: 0 0 2px 1px #4779117a;
+}
+
+.logos {
+    width:12em;
+    display:flex;
+
+    img {
+        width:3em;
+        height:3em;
+        margin-right: 1em;
+        margin-bottom: 0.5em;
+    }
+}
+
+.logos img:hover {
+    box-shadow: 0 0 2px 1px #4779117a;
+}
+
+.custom-shape-divider-bottom-1764654081 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1764654081 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 62px;
+}
+
+.custom-shape-divider-bottom-1764654081 .shape-fill {
+    fill: #DFA312;
+    
+}
+
+.examples {
+    padding-bottom: 4em;
+}
+
+.websites {
+    background-color:#DFA312;
+    position: relative;
+    margin:auto;
+    padding: 10em 0 10em 0;
+    h1 {
+        margin-top: -4em;
+    }
+}
+
+.project-l{
+    width:50%;
+    border-radius:  0 5% 5% 0;
+    background-color: white;
+    display:flex;
+    margin-bottom: 1em;
+    p {
+        margin-right: 0.3em;
+        font-size: 2.5vw;
+    }
+
+    img {
+        width:50%;
+        margin-right:1em;
+    }
+}
+
+#hsclub:hover {
+    cursor: pointer;
+}
+
+#lit:hover {
+    cursor:pointer;
+}
+
+
+.project-r{
+    width:50%;
+    border-radius: 5% 0 0 5%;
+    background-color: white;
+    display:flex;
+    margin-bottom: 1em;
+    margin-left: 50%;
+    min-height: 6em;
+}
+
+.project-r p {
+    margin-left: 0.5em;
+    margin-right: 1em;
+    font-size: 2.5vw;
+}
+
+.project-r img {
+    width:50%;
+    margin-left:1em;
+    float:right;
+    max-width: 100%;
+}
+
+
+.project-re{
+    width:50%;
+    border-radius: 5% 0 0 5%;
+    background-color: white;
+    display:flex;
+    margin-bottom: 1em;
+    margin-left: 50%;
+}
+
+.project-re p {
+    margin-left: 0.5em;
+    margin-right: 5em;
+    font-size: 2.5vw;
+}
+
+.project-re img {
+    width:40%;
+    margin-left:1em;
+    float:right;
+    max-width: 100%;
+}
+
+.custom-shape-divider-bottom-1764654383 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom-1764654383 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 62px;
+}
+
+.custom-shape-divider-bottom-1764654383 .shape-fill {
+    fill: #d0ccca;
+}
+
+.footer {
+    background-color: #d0ccca;
+    padding: 1em 0 1em 0;
+    text-align: center;
+}
+
+.footer a {
+    text-decoration: none;
+    color:black;
+}
+
+.footer a:hover{
+    text-shadow: 2px 2px 3px #de64cb;
+}
